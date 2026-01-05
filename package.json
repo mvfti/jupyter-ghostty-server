@@ -1,0 +1,21 @@
+{
+  "name": "@ghostty-web-server",
+  "version": "0.1.0",
+  "description": "Cross-platform demo server for ghostty-web terminal emulator",
+  "type": "module",
+  "dependencies": {
+    "@lydell/node-pty": "^1.0.1",
+    "ghostty-web": "latest",
+    "minimist": "^1.2.8",
+    "vite": "^7.3.0",
+    "ws": "^8.18.0"
+  },
+  "license": "MIT",
+  "author": "mvfti",
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}
